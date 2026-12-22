@@ -4,7 +4,11 @@ Android 应用下载与更新服务
 
 [下载最新版本](https://github.com/redokeillo/REDO-D2-EXPro2/releases/latest) · [历史版本](https://github.com/redokeillo/REDO-D2-EXPro2/releases)
 
+[备用下载 Android v0.1.15](https://raw.githubusercontent.com/redokeillo/REDO-D2-EXPro2/main/apk/REDO-D2-EXPro2-Preview-0.1.15.apk)
+
 ## 安装与更新
+
+旧版应用下载超时时，可通过备用链接覆盖安装。v0.1.15 起支持自动切换下载线路，并在本次下载中尝试断点续传。
 
 从发布页下载 APK，按手机提示安装。
 

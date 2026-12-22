@@ -4,7 +4,7 @@ Android 应用下载与更新服务
 
 [下载最新版本](https://github.com/redokeillo/REDO-D2-EXPro2/releases/latest) · [历史版本](https://github.com/redokeillo/REDO-D2-EXPro2/releases)
 
-[备用下载 Android v0.1.18](https://raw.githubusercontent.com/redokeillo/REDO-D2-EXPro2/main/apk/REDO-D2-EXPro2-Preview-0.1.18.apk)
+[备用下载 Android v0.1.19](https://raw.githubusercontent.com/redokeillo/REDO-D2-EXPro2/main/apk/REDO-D2-EXPro2-Preview-0.1.19.apk)
 
 ## 安装与更新
 
@@ -26,6 +26,8 @@ v0.1.18 起，应用会在启动后自动检查更新。每个新版本只提示
 To switch to English, open **Device (设备) → … → Language (语言) → English**.
 
 ## 预览功能
+
+- 在设备页点型号或展开图标查看产品特写，左右滑动切换部件。购买渠道暂未开售。
 
 - 上下旋钮调校与运动预览
 - 旋钮、外壳触摸与 LINK 按键映射

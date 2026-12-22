@@ -4,7 +4,7 @@ Android 应用下载与更新服务
 
 [下载最新版本](https://github.com/redokeillo/REDO-D2-EXPro2/releases/latest) · [历史版本](https://github.com/redokeillo/REDO-D2-EXPro2/releases)
 
-[备用下载 Android v0.1.15](https://raw.githubusercontent.com/redokeillo/REDO-D2-EXPro2/main/apk/REDO-D2-EXPro2-Preview-0.1.15.apk)
+[备用下载 Android v0.1.16](https://raw.githubusercontent.com/redokeillo/REDO-D2-EXPro2/main/apk/REDO-D2-EXPro2-Preview-0.1.16.apk)
 
 ## 安装与更新
 
@@ -14,6 +14,8 @@ Android 应用下载与更新服务
 
 - v0.1.14 起，在「设备 → … → 应用更新」检查更新。
 - v0.1.10 至 v0.1.13，在「设备 → 服务中心 → 检查更新」获取新版。
+
+v0.1.16 起支持 gh-proxy.com 公共镜像，失败时回退到 GitHub。镜像可看到请求路径和网络地址。安装前请核对发布页的 SHA-256。
 
 ## 语言 / Language
 

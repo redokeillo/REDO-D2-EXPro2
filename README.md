@@ -4,7 +4,7 @@ Android 应用下载与更新服务
 
 [下载最新版本](https://github.com/redokeillo/REDO-D2-EXPro2/releases/latest) · [历史版本](https://github.com/redokeillo/REDO-D2-EXPro2/releases)
 
-[备用下载 Android v0.1.21](https://raw.githubusercontent.com/redokeillo/REDO-D2-EXPro2/main/apk/REDO-D2-EXPro2-Preview-0.1.21.apk)
+[备用下载 Android v0.1.22](https://raw.githubusercontent.com/redokeillo/REDO-D2-EXPro2/main/apk/REDO-D2-EXPro2-Preview-0.1.22.apk)
 
 ## 安装与更新
 
@@ -13,7 +13,7 @@ Android 应用下载与更新服务
 从发布页下载 APK，按手机提示安装。
 
 - v0.1.14 起，在「设备 → … → 应用更新」检查更新。
-- v0.1.10 至 v0.1.13，在「设备 → 服务中心 → 检查更新」获取新版。
+- v0.1.13 及以前的版本可从本页下载 APK 覆盖安装。
 
 v0.1.16 起支持 gh-proxy.com 公共镜像，失败时回退到 GitHub。镜像可看到请求路径和网络地址。安装前请核对发布页的 SHA-256。
 
@@ -27,7 +27,7 @@ To switch to English, open **Device (设备) → … → Language (语言) → E
 
 ## 预览功能
 
-- 在设备页点型号或展开图标查看产品特写，左右滑动切换部件。购买渠道暂未开售。
+- 在设备页点型号查看产品特写，左右滑动切换部件。购买渠道暂未开售。
 
 - 上下旋钮调校与运动预览
 - 旋钮、外壳触摸与 LINK 按键映射

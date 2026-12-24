@@ -4,7 +4,7 @@ Android 应用下载与更新服务
 
 [下载最新版本](https://github.com/redokeillo/REDO-D2-EXPro2/releases/latest) · [历史版本](https://github.com/redokeillo/REDO-D2-EXPro2/releases)
 
-[备用下载 Android v0.1.31](https://raw.githubusercontent.com/redokeillo/REDO-D2-EXPro2/main/apk/REDO-D2-EXPro2-Preview-0.1.31.apk)
+[备用下载 Android v0.1.32](https://raw.githubusercontent.com/redokeillo/REDO-D2-EXPro2/main/apk/REDO-D2-EXPro2-Preview-0.1.32.apk)
 
 ## 安装与更新
 
@@ -38,3 +38,9 @@ To switch to English, open **Device (设备) → … → Language (语言) → E
 v0.1.21 起，蓝牙关闭或权限不足时，可从提示进入系统设置。返回后点「重新查找」。信号格仅供参考，设备编号只代表本次查找顺序。
 
 v0.1.17 支持尝试建立蓝牙 LE 连接，尚未实机联调。仅显示广播名称匹配的可连接设备。调校、映射与灯光均为本地预览，不向设备写入配置。此处仅分发 Android 应用，不提供硬件固件。
+
+## 安装编号与隐私
+
+- 首次启动时在本机生成随机安装编号。更新后保留，清除应用数据或重装会重新生成。可在「设备 → 更多 → 安装编号」查看。
+- 登记完全自愿。仅在同意后向 Cloudflare Worker 提交随机编号，登记表保存编号、序号和首次登记日期，由 GitHub 私有仓库定时同步。未登记不影响使用。失败时下次启动重试，也可停止重试。
+- 商城支持自定义中框、旋钮、按键及内外灯环，实时预览与测试报价。订单及收货信息只保存在本机，不参与编号登记。暂未开售，请勿实际付款。

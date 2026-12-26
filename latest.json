@@ -1,13 +1,13 @@
 {
-  "tag_name": "v0.1.59",
+  "tag_name": "v0.1.60",
   "assets": [
     {
-      "id": 946208058,
-      "name": "REDO-D2-EXPro2-Preview-0.1.59.apk",
-      "size": 6607896,
+      "id": 946406763,
+      "name": "REDO-D2-EXPro2-Preview-0.1.60.apk",
+      "size": 6554648,
       "state": "uploaded",
-      "browser_download_url": "https://github.com/redokeillo/REDO-D2-EXPro2/releases/download/v0.1.59/REDO-D2-EXPro2-Preview-0.1.59.apk",
-      "digest": "sha256:7dfec3fce632e187afe2156f4254d2c1d7ea3275367badacf046bf061a391c64"
+      "browser_download_url": "https://github.com/redokeillo/REDO-D2-EXPro2/releases/download/v0.1.60/REDO-D2-EXPro2-Preview-0.1.60.apk",
+      "digest": "sha256:07da4ce0906dcf422b20cc43f6ffe0e5dd3b5033a49ebbf7fb54785a91211519"
     }
   ]
 }

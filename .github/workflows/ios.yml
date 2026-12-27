@@ -1,4 +1,4 @@
-name: iOS archive
+name: iOS archive (Xcode 26)
 on:
   push:
     branches: [ios-build]
@@ -6,7 +6,7 @@ permissions:
   contents: write
 jobs:
   package:
-    runs-on: macos-15
+    runs-on: macos-26
     timeout-minutes: 12
     steps:
       - name: Verify build input
@@ -33,4 +33,7 @@ jobs:
       - name: Store unsigned build in draft
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh release upload ios-v0.1.70 REDO-D2-iOS-0.1.70-unsigned.ipa --repo "$GITHUB_REPOSITORY"
+        run: |
+          if ! gh release view ios-v0.1.70 -R "$GITHUB_REPOSITORY" --json assets --jq '.assets[].name' | grep -q '^REDO-D2-iOS-0.1.70-unsigned.ipa$'; then
+            gh release upload ios-v0.1.70 REDO-D2-iOS-0.1.70-unsigned.ipa --repo "$GITHUB_REPOSITORY"
+          fi

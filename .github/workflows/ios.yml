@@ -1,0 +1,36 @@
+name: iOS archive
+on:
+  push:
+    branches: [ios-build]
+permissions:
+  contents: write
+jobs:
+  package:
+    runs-on: macos-15
+    timeout-minutes: 12
+    steps:
+      - name: Verify build input
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          gh api -H "Accept: application/octet-stream" repos/$GITHUB_REPOSITORY/releases/assets/952857350 > source.zip
+          echo 'c0f75898e68f2345cb7ac94ce243cae005aba21fa3639fd799d35bc64b6df543  source.zip' | shasum -a 256 -c -
+          unzip -q source.zip
+      - name: Build for iPhone
+        run: |
+          set -euo pipefail
+          xcodebuild -version
+          xcodebuild -project REDO.xcodeproj -scheme REDO -configuration Release -destination 'generic/platform=iOS' -derivedDataPath build CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO clean build -quiet
+          mkdir Payload
+          cp -R build/Build/Products/Release-iphoneos/REDO.app Payload/
+          plutil -lint Payload/REDO.app/Info.plist
+          test -s Payload/REDO.app/Web/index.html
+          test -s Payload/REDO.app/Web/bridge.js
+          lipo -verify_arch arm64 Payload/REDO.app/REDO
+          zip -q -r REDO-D2-iOS-0.1.70-unsigned.ipa Payload
+          shasum -a 256 *.ipa
+      - name: Store unsigned build in draft
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release upload ios-v0.1.70 REDO-D2-iOS-0.1.70-unsigned.ipa --repo "$GITHUB_REPOSITORY"
